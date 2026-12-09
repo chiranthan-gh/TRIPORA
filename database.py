@@ -90,7 +90,7 @@ def initialize_database():
         """)
 
 
-        # USERS TABLE - NEW
+        # USERS TABLE
 
         cursor.execute("""
             CREATE TABLE IF NOT EXISTS users (
@@ -111,6 +111,10 @@ def initialize_database():
         # SAMPLE FLIGHTS
 
         sample_flights = [
+
+            # ----------------------------------
+            # FLIGHTS: 05 DECEMBER 2026
+            # ----------------------------------
 
             (
                 "IndiGo", "6E-201",
@@ -156,6 +160,59 @@ def initialize_database():
                 "Akasa Air", "QP-220",
                 "Bengaluru", "Hyderabad",
                 "2026-12-05",
+                "11:00", "12:10",
+                3200, 25
+            ),
+
+
+            # ----------------------------------
+            # FLIGHTS: 18 DECEMBER 2026
+            # ----------------------------------
+
+            (
+                "IndiGo", "6E-201",
+                "Bengaluru", "Mumbai",
+                "2026-12-18",
+                "06:30", "08:15",
+                4500, 45
+            ),
+
+            (
+                "Air India", "AI-501",
+                "Bengaluru", "Mumbai",
+                "2026-12-18",
+                "09:00", "10:50",
+                5200, 32
+            ),
+
+            (
+                "Akasa Air", "QP-132",
+                "Bengaluru", "Delhi",
+                "2026-12-18",
+                "07:15", "10:00",
+                6100, 28
+            ),
+
+            (
+                "IndiGo", "6E-305",
+                "Mumbai", "Delhi",
+                "2026-12-18",
+                "12:00", "14:10",
+                4800, 40
+            ),
+
+            (
+                "Air India", "AI-601",
+                "Delhi", "Bengaluru",
+                "2026-12-18",
+                "16:30", "19:15",
+                6500, 35
+            ),
+
+            (
+                "Akasa Air", "QP-220",
+                "Bengaluru", "Hyderabad",
+                "2026-12-18",
                 "11:00", "12:10",
                 3200, 25
             )
